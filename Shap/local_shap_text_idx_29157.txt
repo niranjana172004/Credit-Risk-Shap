@@ -1,0 +1,26 @@
+Index: 29157
+Predicted probability: 0.834069
+
+Top positive contributions (push towards default/high-risk):
+NumberOfTimes90DaysLate                 2.462670
+NumberOfTime60-89DaysPastDueNotWorse    1.534682
+RevolvingUtilizationOfUnsecuredLines    0.914008
+age                                     0.201766
+DebtRatio                               0.167930
+Unnamed: 0                              0.029507
+MonthlyIncome                           0.018244
+NumberOfOpenCreditLinesAndLoans         0.009965
+NumberRealEstateLoansOrLines           -0.039883
+NumberOfDependents                     -0.043039
+
+Top negative contributions (push away from default/low-risk):
+NumberOfTime30-59DaysPastDueNotWorse   -0.089070
+NumberOfDependents                     -0.043039
+NumberRealEstateLoansOrLines           -0.039883
+NumberOfOpenCreditLinesAndLoans         0.009965
+MonthlyIncome                           0.018244
+Unnamed: 0                              0.029507
+DebtRatio                               0.167930
+age                                     0.201766
+RevolvingUtilizationOfUnsecuredLines    0.914008
+NumberOfTime60-89DaysPastDueNotWorse    1.534682

@@ -1,0 +1,12 @@
+feature,shap_abs_mean
+RevolvingUtilizationOfUnsecuredLines,0.7089624567651088
+NumberOfTime30-59DaysPastDueNotWorse,0.3001904196726055
+age,0.2342739296224871
+NumberOfTimes90DaysLate,0.22724592745669622
+NumberOfOpenCreditLinesAndLoans,0.1488365508128799
+DebtRatio,0.1198856384211737
+NumberOfTime60-89DaysPastDueNotWorse,0.11492511052222235
+NumberRealEstateLoansOrLines,0.10620744494767388
+MonthlyIncome,0.09889627799366923
+Unnamed: 0,0.029061634508675126
+NumberOfDependents,0.02316177410771556

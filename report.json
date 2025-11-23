@@ -1,0 +1,7 @@
+{
+  "test_auc": 0.8685933229081253,
+  "test_accuracy": 0.9369666666666666,
+  "test_f1": 0.2861457153642884,
+  "model": "LGBMClassifier",
+  "n_features": 11
+}

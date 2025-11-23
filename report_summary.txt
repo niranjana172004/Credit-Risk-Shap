@@ -1,0 +1,32 @@
+Credit Risk Interpretability - Short Report
+==========================================
+Data file: /content/drive/MyDrive/cs-training.csv
+Target column: SeriousDlqin2yrs
+Test AUC: 0.8686
+Test Accuracy: 0.9370
+
+Top features by permutation importance (top 10):
+- RevolvingUtilizationOfUnsecuredLines: 0.071139
+- NumberOfTimes90DaysLate: 0.033139
+- NumberOfTime30-59DaysPastDueNotWorse: 0.033085
+- NumberOfTime60-89DaysPastDueNotWorse: 0.015686
+- age: 0.011823
+- NumberOfOpenCreditLinesAndLoans: 0.006170
+- DebtRatio: 0.005222
+- MonthlyIncome: 0.003278
+- NumberRealEstateLoansOrLines: 0.002607
+- NumberOfDependents: 0.000470
+
+Top features by mean absolute SHAP (top 10):
+- RevolvingUtilizationOfUnsecuredLines: 0.708962
+- NumberOfTime30-59DaysPastDueNotWorse: 0.300190
+- age: 0.234274
+- NumberOfTimes90DaysLate: 0.227246
+- NumberOfOpenCreditLinesAndLoans: 0.148837
+- DebtRatio: 0.119886
+- NumberOfTime60-89DaysPastDueNotWorse: 0.114925
+- NumberRealEstateLoansOrLines: 0.106207
+- MonthlyIncome: 0.098896
+- Unnamed: 0: 0.029062
+
+Local explanations saved to local_shap_* files in outputs.

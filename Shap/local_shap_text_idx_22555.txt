@@ -1,0 +1,26 @@
+Index: 22555
+Predicted probability: 0.850943
+
+Top positive contributions (push towards default/high-risk):
+RevolvingUtilizationOfUnsecuredLines    1.575380
+NumberOfTimes90DaysLate                 1.496718
+NumberOfTime60-89DaysPastDueNotWorse    1.267919
+NumberOfTime30-59DaysPastDueNotWorse    0.358900
+DebtRatio                               0.277378
+age                                     0.191292
+NumberOfOpenCreditLinesAndLoans         0.150908
+MonthlyIncome                           0.028175
+Unnamed: 0                             -0.000327
+NumberOfDependents                     -0.018794
+
+Top negative contributions (push away from default/low-risk):
+NumberRealEstateLoansOrLines           -0.033491
+NumberOfDependents                     -0.018794
+Unnamed: 0                             -0.000327
+MonthlyIncome                           0.028175
+NumberOfOpenCreditLinesAndLoans         0.150908
+age                                     0.191292
+DebtRatio                               0.277378
+NumberOfTime30-59DaysPastDueNotWorse    0.358900
+NumberOfTime60-89DaysPastDueNotWorse    1.267919
+NumberOfTimes90DaysLate                 1.496718
